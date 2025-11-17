@@ -1,9 +1,38 @@
 {
   "dashboard": {
     "title": "Dashboard",
-    "description": "Welcome to your dashboard!"
+    "description": "Welcome to your dashboard!",
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "inactiveUsers": "Inactive Users",
+    "pendingUsers": "Pending Users",
+    "recentUsers": "Recent Active Users",
+    "viewAllUsers": "View All Users",
+    "noRecentUsers": "No recent active users found"
   },
   "usersList": {
-    "title": "Users List"
+    "title": "Users List",
+    "filterByStatus": "Filter by Status",
+    "allStatuses": "All Statuses",
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "id": "ID",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "status": "Status",
+    "createdAt": "Created At",
+    "updatedAt": "Updated At",
+    "balance": "Balance",
+    "currency": "Currency",
+    "street": "Street",
+    "city": "City",
+    "zip": "ZIP",
+    "country": "Country",
+    "actions": "Actions",
+    "loading": "Loading...",
+    "error": "Error loading users",
+    "noUsers": "No users found"
   }
 }

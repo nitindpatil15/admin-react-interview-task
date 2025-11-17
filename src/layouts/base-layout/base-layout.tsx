@@ -18,6 +18,11 @@ const BaseLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
         label: <Link to="/">Dashboard</Link>,
         icon: <HomeOutlined />,
       },
+      {
+        key: '/users/list',
+        label: <Link to="/users/list">Users</Link>,
+        icon: <UserOutlined />,
+      },
     ],
     [],
   )
